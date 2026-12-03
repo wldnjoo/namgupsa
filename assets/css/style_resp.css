@@ -1,0 +1,359 @@
+@media (max-width: 1600px) {
+.wrap { width: 100%; padding: 0px 2%; }
+.con_box.wrap { padding: 0px 0px 150px; }
+#logo { left: 2%; }
+#tnb { right: 2%; }
+.copy_right { right: 3%; }
+.rolling .text { left: 52%; }
+.main_visual .frame .swiper-scrollbar { left: 2%; }
+#main_01 .main01 > div { column-gap: 40px; }
+#main_01 .main01 div.notice { width: 52%; }
+#main_01 .main01 div.popup_wrap { width: 45%; }
+#main_02 .main02 .gallery .gal_img p span { font-size: 16px; }
+}
+@media (max-width: 1400px) {
+.con_box.wrap { padding: 0px 3% 150px; }
+}
+@media (max-width: 1300px) {
+#main_01 .main01 .tabs { column-gap: 30px; }
+#main_01 .main01 .tabbox li span.label { width: 65px; margin-right: 18px; }
+#main_01 .main01 .tabbox li p { width: 60%; }
+.tab { margin-bottom: 10px; }
+#calendar { padding: 20px; min-height: auto; }
+.calendar_wrap { margin-bottom: 10px; }
+.cal_title { margin-bottom: 20px; }
+.cal_title h2 { font-size: 18px; }
+.cal_con .calendar_table td :is(a, .calendar-date) { height: 45px; }
+.cal_con .calendar_table td :is(a, .calendar-date) span { width: 34px; height: 34px; line-height: 34px; font-size: 15px; }
+.cal_con .calendar_table th { font-size: 14px; height: 30px; }
+.calendar_dayinfo .dinfo { column-gap: 15px; }
+.calendar_dayinfo .dinfo p { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.calendar_dayinfo .dayinfo { height: 45px; }
+#main_05 { padding: 25px 0px; }
+}
+@media (max-width: 1080px) {
+.rolling .text { top: 38%; }
+.rolling .text p { font-size: 38px; }
+.rolling .text h2 { font-size: 60px; line-height: 1.4; }
+.main_visual { padding-top: 70px; height: auto; aspect-ratio: 1 / 0.8; }
+.main_visual .frame .swiper-scrollbar { width: 520px; }
+.main_visual .frame .scrol { display: none; }
+.rolling .text { left: 53%; }
+#main_01 .main01 > div { column-gap: 20px; }
+#main_01 .main01 .tabs { column-gap: 20px; }
+#main_01 .main01 .tabs li::before { top: -10px; width: 6px; }
+#main_01 .main01 .tabbox > ul > li li { padding: 12px 0px; }
+#main_01 .main01 .tabbox li p { font-size: 18px; }
+#main_01 .main01 .tab a { font-size: 28px; }
+#main_01 .main01 .tab a::before { width: 35px; }
+#main_01 .main01 .tabbox li i { width: 105px; font-size: 15px; }
+.popup_wrap .pop_arrow { width: 90px; }
+.popup_wrap .pop_arrow .swiper-button-prev { width: 35px; }
+.popup_wrap .pop_arrow .swiper-button-next { width: 35px; }
+.popup_wrap .pop_arrow img { width: 35px; }
+#main_02 .main02 { column-gap: 20px; }
+#main_02 .main02 .main02_right { gap: 20px; }
+#main_02 .main02 .main02_right > div { width: calc(50% - 10px); }
+#main_02 .main02 .gallery .gal_img { aspect-ratio: 1 / 1.3; }
+.cal_con .calendar_table td :is(a, .calendar-date) span { width: 30px; height: 30px; line-height: 30px; font-size: 14px; }
+#main_02 .main02 .gallery .gal_img p { flex-direction: column; align-items: flex-start; row-gap: 5px; word-break: keep-all; }
+#main_02 .main02 .gallery .gal_img p span { font-size: 14px; }
+#main_02 .main02 .title a { font-size: 28px; }
+#main_02 .main02 .title a::before { top: 50%; width: 35px; }
+}
+@media (max-width: 890px) {
+#main_container .mb120 { margin-bottom: 60px; }
+#main_01 .main01 > div { flex-wrap: wrap; row-gap: 60px; }
+#main_01 .main01 div.notice { width: 100%; }
+#main_01 .main01 div.popup_wrap { width: 100%; }
+#main_01 .main01 .tabbox li p { width: 80%; }
+#main_02 { padding: 20px 0px 0px; }
+#main_02::before { top: auto; bottom: 0px; transform: translateY(0px); width: 92%; height: 50%; }
+#main_02 .main02 { flex-wrap: wrap; row-gap: 60px; }
+#main_02 .main02 .main02_left, #main_02 .main02 .main02_right { width: 100%; }
+#main_02 .main02 .gallery .gal_img { aspect-ratio: 1 / 0.8; }
+#calendar { min-height: auto; }
+.cal_con .calendar_table td :is(a, .calendar-date) span { width: 40px; height: 40px; line-height: 40px; font-size: 20px; }
+.cal_title h2 { font-size: 22px; }
+.cal_con .calendar_table td :is(a, .calendar-date) { height: 54px; }
+.calendar_dayinfo { padding-left: 4%; }
+#main_05 .famil { column-gap: 15px; }
+}
+@media (max-width: 790px) {
+#logo { left: 3%; }
+#tnb { right: 3%; }
+#main_01 .main01 .tabbox li p { width: 60%; }
+.cal_title h2 { font-size: 22px; }
+.cal_con .calendar_table th { font-size: 13px; }
+.calendar_dayinfo .dinfo span { width: 65px; font-size: 14px; }
+.calendar_dayinfo .dinfo p { font-size: 15px; }
+#main_02 .main02 .title h3 { font-size: 24px; }
+#main_02 .main02 .gallery .gal_img p { padding: 15px 97px 15px 11px; }
+#main_02 .main02 .gallery .gal_img p span { right: 15px; width: 80px; }
+#main_02 .main02 .main02_right { gap: 10px; }
+#main_02 .main02 .main02_right > div { width: calc(50% - 5px); }
+#main_05 { padding: 20px 0px; }
+#main_06 .famil > div:last-child { margin-bottom: 0px; }
+#main_06 .famil ul { flex-wrap: wrap; gap: 20px; }
+#main_06 .famil ul li { width: auto; }
+#main_06 .famil ul li img { height: 100%; }
+#main_06 .famil .famil_top li img { height: 30px; }
+#main_06 .famil .famil_bottom li { width: 160px; }
+#main_06 .famil h5 { font-size: 16px; }
+}
+@media (max-width: 660px) {
+.main_visual { padding-top: 64px; height: auto; aspect-ratio: 1 / 1; }
+.rolling .text h2 { font-size: 55px; }
+.rolling .text p { font-size: 35px; }
+.rolling .text { top: 46%; }
+footer { padding: 40px 0px 60px; }
+#ft .ft_ul { column-gap: 30px; }
+#ft .ft_ul li a { font-size: 16px; }
+#ft .ft_info h2 { font-size: 25px; margin: 0px 0px 8px; }
+#ft .ft_info p { margin-bottom: 14px; font-size: 14px; }
+}
+@media (max-width: 490px) {
+#main_01 .main01 .tab { position: relative; display: block; }
+#main_01 .main01 .tab a { position: absolute; top: -70px; right: 0px; width: 35px; }
+#main_01 .main01 .tab a::before { left: 27%; top: 53%; }
+#main_01 .main01 .tabs { width: 100%; justify-content: space-between; column-gap: 0px; }
+#main_01 .main01 .tabs li { font-size: 18px; }
+#main_01 .main01 .tabbox li span.label { width: 54px; margin-right: 16px; font-size: 14px; }
+#main_02 .main02 { row-gap: 70px; }
+#main_02::before { height: 46%; }
+#calendar { padding: 30px 20px 20px; }
+.calendar_wrap { margin-bottom: 0px; }
+.cal_con .calendar_table td :is(a, .calendar-date) { height: 45px; }
+.cal_con .calendar_table td :is(a, .calendar-date) span { width: 32px; height: 32px; line-height: 32px; font-size: 16px; font-weight: 500; }
+.cal_con .calendar_table th { font-size: 14px; }
+.calendar_dayinfo .dinfo { column-gap: 10px; }
+.calendar_dayinfo .dinfo span { width: 60px; font-size: 13px; }
+#main_02 .main02 .gallery .gal_img p { flex-direction: column; align-items: flex-start; padding: 12px; row-gap: 5px; font-size: 16px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#main_02 .main02 .gallery .gal_img p span { font-size: 12px; }
+#main_06 .famil .famil_top li img { height: 25px; }
+#main_06 .famil .famil_bottom li { width: 90px; }
+#ft .ft_ul { column-gap: 14px; }
+#ft .ft_ul li a { font-size: 15px; }
+#ft .ft_info h2 { width: 210px; font-size: 20px; }
+}
+@media (max-width: 390px) {
+#main_01 .main01 .tabs li { font-size: 16px; }
+#main_02::before { height: 41%; }
+#ft .ft_ul { justify-content: space-between; column-gap: 0px; }
+#ft .ft_ul li a { font-size: 14px; }
+}
+@media (min-width: 1001px) {
+#total_m_lay { display: none; }
+.btnMenuClose { display: none; }
+}
+@media (max-width: 1540px) {
+#full_dropdown { float: right; }
+}
+@media (max-width: 1450px) {
+.main03_left { width: 64%; }
+.main03_right { width: 34%; }
+}
+@media (max-width: 1400px) {
+.wrap { width: 100%; min-width: 320px; padding: 0px 3%; box-sizing: border-box; margin: 0px auto; }
+#logo { left: 3%; }
+#tnb { right: 3%; }
+#sidebar .wrap { padding: 0px; }
+div#bo_list, div#bo_gall, article#bo_v { padding: 0px 3%; max-width: 100%; width: 100%; }
+div#sct, div#sit { padding: 0px 3% 150px; max-width: 100%; width: 100%; }
+.sub_navi_inner { display: none; }
+#bo_v { border-top-width: medium; border-top-style: none; border-top-color: currentcolor; }
+#bo_v_title { border-top: 2px solid rgb(1, 112, 204); }
+div#schedule div#bo_list { padding: 0px; }
+.sConBox { padding: 0px 3%; max-width: 100%; width: 100%; }
+}
+@media (max-width: 1300px) {
+#full_dropdown { display: none; }
+#tnb { display: inline-block; }
+#sidebar { width: 100%; }
+}
+@media (max-width: 1260px) {
+.main03_left { width: 58%; }
+.main03_right { width: 39%; }
+}
+@media (max-width: 1000px) {
+img { max-width: 100%; }
+#full_dropdown { display: none; }
+#container #content { width: 100%; box-sizing: border-box; }
+#container #content .sConBox { padding: 50px 10px; max-width: 768px; }
+#index #container #content { padding: 0px; }
+#bo_v { padding: 20px; }
+#bo_sch .sch_input { width: 60%; }
+#sit_pvi { width: 45%; }
+#sit_ov { width: 50%; }
+.sct_10 .sct_li { width: calc(33.3333% - 16px); }
+.sct_10 .sct_li:nth-child(3n) { margin-right: 0px; }
+.sct_10 .sct_li:nth-child(4n) { margin-right: 1.5%; }
+.sct_10 .sct_li:nth-child(4n+1) { clear: none; }
+.sct_10 .sct_li:nth-child(3n+1) { clear: both; }
+}
+@media (max-width: 900px) {
+.copy_right { width: 100%; position: relative; right: inherit; top: inherit; margin-top: 30px; clear: both; float: left; }
+}
+@media (max-width: 860px) {
+#hd .top_login { display: none; }
+#gnb { height: 70px; border-bottom: 1px solid rgb(221, 221, 221); }
+#logo a img { height: 36px; }
+#logo { top: 3px; }
+#tnb { top: 25px; }
+#main_04 { padding: 0px 0px 40px; }
+.sct_10 .sct_li:nth-child(3n) { margin-right: 0px; }
+.sct_10 .sct_li:nth-child(4n) { margin-right: 1.5%; }
+.sct_10 .sct_li:nth-child(4n+1) { clear: none; }
+.sct_10 .sct_li:nth-child(3n+1) { clear: both; }
+.rolling .text h2 { font-size: 57px; }
+.rolling .text p { font-size: 28px; }
+}
+@media (max-width: 800px) {
+#bo_sch .sch_input { width: 47%; }
+#bo_v_con table { table-layout: unset !important; }
+#bo_v_con table td p { line-height: 1.2; }
+#bo_v_con table td span { line-height: 1.4; }
+}
+@media (max-width: 780px) {
+.sVisual { height: 300px; }
+#sit_pvi { width: 100%; max-width: 100%; text-align: center; margin-bottom: 30px; }
+#sit_ov { width: 100%; height: auto; min-height: auto; }
+#sit_desc_btn { text-align: right; }
+.sct_10 .sct_li { width: calc(50% - 12px); }
+.sct_10 .sct_li .sct_img { border-radius: 12px; }
+}
+@media (max-width: 768px) {
+#sidebar .home { display: none; }
+#sidebar .snb { width: 50%; }
+}
+@media (max-width: 700px) {
+.calendar_wrap { width: 100%; border-right-width: medium; border-right-style: none; border-right-color: currentcolor; }
+.main03_right { width: 100%; float: left; margin: 3% auto 0px; clear: both; }
+}
+@media (max-width: 640px) {
+.mb { display: block; }
+#hd .top_login { display: none; }
+#tnb { right: 3%; }
+#sidebar > div a { font-size: 14px; }
+.sub_navi_inner { margin-bottom: 20px; }
+.sConBox h2 { font-size: 20px; }
+.sConBox h3 { font-size: 18px; line-height: 25px; }
+#bo_v { padding: 10px; }
+#bo_sch { width: 100%; }
+#bo_sch select { display: none; }
+#bo_sch .sch_input { width: 82%; }
+dl.note { margin-top: 50px; }
+dl.note dt { font-size: 20px; }
+p.note { font-size: 14px; }
+div#sit { margin: 30px auto; }
+div#sct, div#sit { padding: 0px 3% 80px; }
+#sit_btn_buy { padding: 10px 28px; font-size: 18px; }
+#sit_title { font-size: 24px; padding-bottom: 0px; }
+.contents_tit span { font-size: 24px; }
+#sit_pvi { width: 100%; max-width: 100%; text-align: center; margin-bottom: 30px; }
+#sit_ov { width: 100%; height: auto; min-height: auto; }
+#sit_desc_btn { text-align: right; }
+.privateD { padding: 20px; }
+}
+@media (max-width: 610px) {
+.group { overflow-x: scroll; }
+}
+@media (max-width: 600px) {
+.sct_10 .sct_li:nth-child(3n) { margin-right: 0px; }
+.sct_10 .sct_li:nth-child(3n+1) { clear: none; }
+.sct_10 .sct_li:nth-child(4n) { margin-right: 0px; }
+.sct_10 .sct_li:nth-child(2n) { float: right; }
+.sct_10 .sct_li { width: 100%; }
+.sct_10 .sct_li:nth-child(2n+1) { clear: both; }
+.sct_10 .sct_img { margin: 0px 0px 20px; }
+.sct_10 .sct_img a { font-size: 16px; }
+#fregister section { margin: 10px auto 60px !important; }
+#fregister .fregister_agree { top: inherit !important; padding: 10px !important; }
+#photogallery h2 { font-size: 31px; }
+.tabs li span, .tabs li.active span { font-size: 15px; }
+#bo_v_file li { padding: 5px 10px 25px; font-size: 14px; }
+.bo_v_file_cnt { top: 32px; right: 10px; }
+#bo_v_file a { font-size: 16px; }
+.sVisual > div h2 { font-size: 40px; }
+.sVisual > div p { font-size: 16px; }
+#sidebar .snb > .over span { font-size: 1.1em; }
+.tbl_head01 thead th { font-size: 1em; }
+}
+@media (max-width: 570px) {
+#sit_desc_btn { margin: 27px 0px 30px; text-align: center; }
+}
+@media (max-width: 500px) {
+.mbskin { width: 100%; }
+.rolling .text h2 { font-size: 34px; }
+.rolling .text p { font-size: 20px; }
+}
+@media (max-width: 440px) {
+.bo_v_left, .bo_v_com { margin: 10px 0px; float: right; }
+#gnb { height: 64px; }
+#logo a img { height: 30px; }
+#logo { top: 5px; }
+#tnb { top: 20px; }
+.sub_title h4 { font-size: 29px; margin-bottom: 34px; padding: 30px 0px 10px; }
+}
+@media (max-width: 400px) {
+p.note { line-height: 20px; height: 40px; }
+}
+@media (max-width: 370px) {
+.sct_10 .sct_li { width: 100% !important; }
+.copy_right select { width: 100%; }
+.grid_3 { width: 117px; }
+}
+#gnb > .wrap { height: 100%; pointer-events: none; }
+#gnb #logo { top: 50%; transform: translateY(-50%); width: 300px; max-width: calc(100% - 80px); pointer-events: auto; }
+#gnb #logo a img { width: 100%; height: auto; max-height: 44px; object-fit: contain; }
+#gnb #tnb { top: 50%; transform: translateY(-50%); pointer-events: auto; }
+#total_m_lay .m_tnb img { width: 260px; max-width: 100%; height: auto; object-fit: contain; }
+[data-calendar-step][aria-disabled="true"] { opacity: 0.25; cursor: default; pointer-events: none; }
+#schedule .schedule-calendar-navigation { display: flex; align-items: center; justify-content: center; gap: 24px; margin: 0 0 28px; }
+#schedule .schedule-calendar-navigation .fg_month_title { display: flex; align-items: center; justify-content: center; min-width: 176px; min-height: 40px; margin: 0; font-size: 30px; font-weight: 600; line-height: 1.2; white-space: nowrap; }
+#schedule .calendar-nav-button { display: grid; place-items: center; flex: 0 0 40px; width: 40px; height: 40px; margin: 0; padding: 0; border: 0; border-radius: 50%; outline: none; box-shadow: none; background: #164ccc; color: #fff; line-height: 1; cursor: pointer; }
+#schedule .calendar-nav-button::before { content: ""; display: block; width: 9px; height: 9px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; }
+#schedule .calendar-nav-button[data-calendar-step="-1"]::before { transform: translateX(2px) rotate(135deg); }
+#schedule .calendar-nav-button[data-calendar-step="1"]::before { transform: translateX(-2px) rotate(-45deg); }
+#schedule .calendar-nav-button:hover:not(:disabled) { background: #123ca3; }
+#schedule .calendar-nav-button:focus-visible { outline: 2px solid #164ccc; outline-offset: 4px; }
+@media (max-width: 480px) {
+#schedule .schedule-calendar-navigation { gap: 16px; margin-bottom: 22px; }
+#schedule .schedule-calendar-navigation .fg_month_title { min-width: 144px; min-height: 36px; font-size: 24px; }
+#schedule .calendar-nav-button { flex-basis: 36px; width: 36px; height: 36px; }
+}
+@media (max-width: 1200px) {
+#gnb #logo { width: 270px; }
+}
+@media (max-width: 860px) {
+#gnb #logo { width: 260px; max-width: calc(-90px + 100vw); }
+#gnb #logo a img { max-height: 36px; }
+}
+@media (max-width: 480px) {
+#gnb #logo { width: 250px; }
+#gnb #logo a img { max-height: 30px; }
+}
+
+/* Original registration list: small spacing and alignment adjustments only. */
+#sct .shoptab { flex-wrap: wrap; row-gap: 10px; }
+#sct .shoptab li { padding: 0; }
+#sct .shoptab a { display: block; padding: 10px 25px; color: inherit; font: inherit; text-decoration: none; }
+#sct .shoptab a:focus-visible { outline: 2px solid #164ccc; outline-offset: 3px; border-radius: 10px; }
+#sct .sct_img > a { float: none; }
+#sct .sct_txt a h3 { min-height: 2.8em; font-size: 20px; line-height: 1.4; }
+#sct .edu-data, #sct .edu-start, #sct .edu-in { margin-bottom: 6px; overflow-wrap: anywhere; }
+@media (min-width: 601px) {
+#sct .sct_txt p.edu-start:nth-of-type(3) { min-height: 46px; }
+}
+
+/* Main schedule and galleries share their existing top and bottom lines. */
+#main_02 .main02_left { display: flex; flex-direction: column; min-width: 0; }
+#main_02 #calendar { flex: 1; justify-content: space-between; }
+#main_02 .main02_right > div { display: flex; flex-direction: column; min-width: 0; }
+#main_02 .main02_right .gallery { flex: 1; width: 100%; min-height: 0; aspect-ratio: 1 / .98; }
+@media (min-width: 891px) and (max-width: 1080px) {
+#main_02 .main02_right .gallery { aspect-ratio: 1 / 1.3; }
+}
+@media (max-width: 890px) {
+#main_02 .main02_right .gallery { aspect-ratio: 1 / .8; }
+}
