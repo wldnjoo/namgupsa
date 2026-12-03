@@ -1,0 +1,1478 @@
+{
+  "source": "http://namgupsa.or.kr",
+  "pages": [
+    {
+      "url": "http://namgupsa.or.kr/",
+      "file": "index.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/register.php",
+      "file": "sub/bbs-register.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/login.php",
+      "file": "sub/bbs-login.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/shop/list.php?ca_id=10",
+      "file": "sub/shop-list--dba4396fa9a5.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/sub/greeting.php",
+      "file": "sub/sub-greeting.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/sub/vision.php",
+      "file": "sub/sub-vision.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/sub/history.php",
+      "file": "sub/sub-history.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/sub/organ.php",
+      "file": "sub/sub-organ.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=disclosure",
+      "file": "sub/bbs-board--d14445d299e7.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=rules",
+      "file": "sub/bbs-board--d55f4446f8c8.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/sub/location.php",
+      "file": "sub/sub-location.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/sub/sportsall.php",
+      "file": "sub/sub-sportsall.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/sub/sportselite.php",
+      "file": "sub/sub-sportselite.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/sub/category.php",
+      "file": "sub/sub-category.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/sub/sports.php",
+      "file": "sub/sub-sports.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=schedule",
+      "file": "sub/bbs-board--309cd90ec3c8.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=season",
+      "file": "sub/bbs-board--04c072da1904.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=photogallery",
+      "file": "sub/bbs-board--4f7a665f1ab1.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=notice",
+      "file": "sub/bbs-board--983d4a9ee638.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=recruit",
+      "file": "sub/bbs-board--88af2602b3ee.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=document",
+      "file": "sub/bbs-board--390be7849a4f.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=lecture",
+      "file": "sub/bbs-board--040ed24aee59.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=freeboard",
+      "file": "sub/bbs-board--2e20823680c9.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=notice&wr_id=153",
+      "file": "sub/bbs-board--3dabed5f2057.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=freeboard&wr_id=4",
+      "file": "sub/bbs-board--3b5061ff3032.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=recruit&wr_id=51",
+      "file": "sub/bbs-board--10aba868eec0.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=notice&wr_id=143",
+      "file": "sub/bbs-board--3277ca14545a.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=notice&wr_id=151",
+      "file": "sub/bbs-board--e9a0f4ec6d0b.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=photogallery&wr_id=201",
+      "file": "sub/bbs-board--3ac061c170ad.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=photogallery&wr_id=204",
+      "file": "sub/bbs-board--f2e1f91fee0a.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=photogallery&wr_id=203",
+      "file": "sub/bbs-board--4fc7021a8fdd.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=lecture&wr_id=41",
+      "file": "sub/bbs-board--49fd8f21bceb.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=lecture&wr_id=38",
+      "file": "sub/bbs-board--b2dbd6fd39ce.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/sub/sub08_02.php",
+      "file": "sub/sub-sub08_02.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/sub/sub08_03.php",
+      "file": "sub/sub-sub08_03.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/shop/list.php?ca_id=10&oc_id=23",
+      "file": "sub/shop-list--fc83df4d88e2.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/shop/list.php?ca_id=10&oc_id=22",
+      "file": "sub/shop-list--425e93acd624.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/shop/item.php?it_id=1784785913",
+      "file": "sub/shop-item--668f80a79f97.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/shop/item.php?it_id=1784772765",
+      "file": "sub/shop-item--671a399e508c.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/shop/item.php?it_id=1775636547",
+      "file": "sub/shop-item--860659da7d46.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=rules&wr_id=4",
+      "file": "sub/bbs-board--9644d534d523.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=rules&wr_id=3",
+      "file": "sub/bbs-board--34421572e87e.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=everyday",
+      "file": "sub/bbs-board--8b058109e0ba.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=competition",
+      "file": "sub/bbs-board--423f593db14c.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=tournament",
+      "file": "sub/bbs-board--b057a67ea069.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/board.php?bo_table=document&wr_id=22",
+      "file": "sub/bbs-board--ef3c978307bc.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/link.php?bo_table=lecture&wr_id=41&no=1",
+      "file": "sub/bbs-link--ceb6f0892afd.html",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/bbs/link.php?bo_table=lecture&wr_id=38&no=1",
+      "file": "sub/bbs-link--e16d4db15473.html",
+      "ok": true
+    }
+  ],
+  "assets": [
+    {
+      "url": "http://namgupsa.or.kr/css/bootstrap.min.css",
+      "file": "assets/css/bootstrap.min.css",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/css/default_shop.css?ver=171222",
+      "file": "assets/css/default_shop.css",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/css/style_resp.css",
+      "file": "assets/css/style_resp.css",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/css/swiper.css",
+      "file": "assets/css/swiper.css",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/css/font-awesome.min.css",
+      "file": "assets/css/font-awesome.min.css",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/favicon.ico",
+      "file": "assets/img/favicon.ico",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/js/jquery-1.8.3.min.js",
+      "file": "assets/js/jquery-1.8.3.min.js",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/js/jquery.shop.menu.js?ver=171222",
+      "file": "assets/js/jquery.shop.menu.js",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/js/jquery.easing.1.3.js",
+      "file": "assets/js/jquery.easing.1.3.js",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/js/jquery.hoverIntent.js",
+      "file": "assets/js/jquery.hoverIntent.js",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/js/jquery.touchdrag.js",
+      "file": "assets/js/jquery.touchdrag.js",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/js/jquery.touchscroll.js",
+      "file": "assets/js/jquery.touchscroll.js",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/js/common.js?ver=171222",
+      "file": "assets/js/common.js",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/js/all.min.js",
+      "file": "assets/js/all.min.js",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/js/swiper.js",
+      "file": "assets/js/swiper.js",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/js/main.js",
+      "file": "assets/js/main.js",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/main/logo.png",
+      "file": "assets/img/main/logo.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/main/arrow_pre.png",
+      "file": "assets/img/main/arrow_pre.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/main/arrow_next.png",
+      "file": "assets/img/main/arrow_next.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/b94bb7b8150dd733b5c9bafc208822d1_1784683107_6395.jpg",
+      "file": "assets/data/editor/2607/b94bb7b8150dd733b5c9bafc208822d1_1784683107_6395.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2606/57fdc9d7ca27724ad1cec64c093c5ab1_1780281432_9075.png",
+      "file": "assets/data/editor/2606/57fdc9d7ca27724ad1cec64c093c5ab1_1780281432_9075.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2606/57fdc9d7ca27724ad1cec64c093c5ab1_1780281322_7637.png",
+      "file": "assets/data/editor/2606/57fdc9d7ca27724ad1cec64c093c5ab1_1780281322_7637.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2606/57fdc9d7ca27724ad1cec64c093c5ab1_1780281190_547.png",
+      "file": "assets/data/editor/2606/57fdc9d7ca27724ad1cec64c093c5ab1_1780281190_547.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/main/ca_arr01.png",
+      "file": "assets/img/main/ca_arr01.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/main/ca_arr02.png",
+      "file": "assets/img/main/ca_arr02.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2610/9a6dbb736b6ced58568791090fa44625_1790845380_1017.jpg",
+      "file": "assets/data/editor/2610/9a6dbb736b6ced58568791090fa44625_1790845380_1017.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2609/1d3b81dd821a307158d50f51a8216bc4_1789549004_4423.jpg",
+      "file": "assets/data/editor/2609/1d3b81dd821a307158d50f51a8216bc4_1789549004_4423.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/d6ddf1b85feb11fe760cdc902501c2ab_1784017231_1363.jpg",
+      "file": "assets/data/editor/2607/d6ddf1b85feb11fe760cdc902501c2ab_1784017231_1363.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/main/family02.png",
+      "file": "assets/img/main/family02.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/main/family03.png",
+      "file": "assets/img/main/family03.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/main/family05.png",
+      "file": "assets/img/main/family05.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/main/family06.png",
+      "file": "assets/img/main/family06.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/main/family07.png",
+      "file": "assets/img/main/family07.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/main/family04.png",
+      "file": "assets/img/main/family04.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/main/family08.png",
+      "file": "assets/img/main/family08.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/main/family10.png",
+      "file": "assets/img/main/family10.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/main/family09.png",
+      "file": "assets/img/main/family09.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/main/f_logo.png",
+      "file": "assets/img/main/f_logo.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/naver_meta/og_image.png",
+      "file": "assets/naver_meta/og_image.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/ceo.jpg",
+      "file": "assets/img/sub/ceo.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/skin/member/basic/style.css?ver=171222",
+      "file": "assets/skin/member/basic/style.css",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/skin/shop/basic/style.css?ver=171222",
+      "file": "assets/skin/shop/basic/style.css",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/item/1784785913/thumb-20260702_2_202664WE64Ko6rWs7J6l7JWg7J247IOd7Zmc7LK07Jyh64yA7ZqM24_280x.jpg",
+      "file": "assets/data/item/1784785913/thumb-20260702_2_202664WE64Ko6rWs7J6l7JWg7J247IOd7Zmc7LK07Jyh64yA7ZqM24_280x.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/shop/img/no_image.gif",
+      "file": "assets/shop/img/no_image.gif",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/item/1775636547/thumb-26031964m07Iqk7Ys7Lig7IOd7Zmc7LK07Jyh6rWQ7Iuk_280x.jpg",
+      "file": "assets/data/item/1775636547/thumb-26031964m07Iqk7Ys7Lig7IOd7Zmc7LK07Jyh6rWQ7Iuk_280x.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/loc_map.png",
+      "file": "assets/img/sub/loc_map.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/loc_call.png",
+      "file": "assets/img/sub/loc_call.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sportselite_banner.jpg",
+      "file": "assets/img/sub/sportselite_banner.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sportselite01.png",
+      "file": "assets/img/sub/sportselite01.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sportselite02.png",
+      "file": "assets/img/sub/sportselite02.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sportselite03.png",
+      "file": "assets/img/sub/sportselite03.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sportselite04.png",
+      "file": "assets/img/sub/sportselite04.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/organ.png",
+      "file": "assets/img/sub/organ.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/organ_mo.png",
+      "file": "assets/img/sub/organ_mo.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/off01.jpg",
+      "file": "assets/img/sub/off01.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/off02.jpg",
+      "file": "assets/img/sub/off02.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/off_no.jpg",
+      "file": "assets/img/sub/off_no.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/off04.jpg",
+      "file": "assets/img/sub/off04.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/off05.jpg",
+      "file": "assets/img/sub/off05.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/off06.jpg",
+      "file": "assets/img/sub/off06.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/off07.jpg",
+      "file": "assets/img/sub/off07.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/off08.jpg",
+      "file": "assets/img/sub/off08.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/off09.jpg",
+      "file": "assets/img/sub/off09.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/off10.jpg",
+      "file": "assets/img/sub/off10.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/off11.jpg",
+      "file": "assets/img/sub/off11.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/off12.jpg",
+      "file": "assets/img/sub/off12.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/off13.jpg",
+      "file": "assets/img/sub/off13.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/off14.jpg",
+      "file": "assets/img/sub/off14.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/off15.jpg",
+      "file": "assets/img/sub/off15.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/off16.jpg",
+      "file": "assets/img/sub/off16.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/staff01.jpg",
+      "file": "assets/img/sub/staff01.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/staff02.jpg",
+      "file": "assets/img/sub/staff02.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/staff03.jpg",
+      "file": "assets/img/sub/staff03.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sportsall_banner.jpg",
+      "file": "assets/img/sub/sportsall_banner.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sportsall01.png",
+      "file": "assets/img/sub/sportsall01.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sportsall02.png",
+      "file": "assets/img/sub/sportsall02.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sportsall03.png",
+      "file": "assets/img/sub/sportsall03.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/skin/board/basic/style.css?ver=171222",
+      "file": "assets/skin/board/basic/style.css",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/home.png",
+      "file": "assets/img/sub/home.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports01.jpg",
+      "file": "assets/img/sub/sports01.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports02.jpg",
+      "file": "assets/img/sub/sports02.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports02_02.jpg",
+      "file": "assets/img/sub/sports02_02.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports04.jpg",
+      "file": "assets/img/sub/sports04.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports05.jpg",
+      "file": "assets/img/sub/sports05.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports06.jpg",
+      "file": "assets/img/sub/sports06.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports07.jpg",
+      "file": "assets/img/sub/sports07.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports08.jpg",
+      "file": "assets/img/sub/sports08.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports09.jpg",
+      "file": "assets/img/sub/sports09.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports10.jpg",
+      "file": "assets/img/sub/sports10.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports11.jpg",
+      "file": "assets/img/sub/sports11.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports12.jpg",
+      "file": "assets/img/sub/sports12.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports13.jpg",
+      "file": "assets/img/sub/sports13.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports15.jpg",
+      "file": "assets/img/sub/sports15.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports18.jpg",
+      "file": "assets/img/sub/sports18.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports19.jpg",
+      "file": "assets/img/sub/sports19.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports20.jpg",
+      "file": "assets/img/sub/sports20.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports21.jpg",
+      "file": "assets/img/sub/sports21.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports22.jpg",
+      "file": "assets/img/sub/sports22.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports23.jpg",
+      "file": "assets/img/sub/sports23.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports24.jpg",
+      "file": "assets/img/sub/sports24.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports25.jpg",
+      "file": "assets/img/sub/sports25.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports26.jpg",
+      "file": "assets/img/sub/sports26.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports27.jpg",
+      "file": "assets/img/sub/sports27.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports28.jpg",
+      "file": "assets/img/sub/sports28.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports29.jpg",
+      "file": "assets/img/sub/sports29.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports31.jpg",
+      "file": "assets/img/sub/sports31.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports32.jpg",
+      "file": "assets/img/sub/sports32.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports03.jpg",
+      "file": "assets/img/sub/sports03.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports14.jpg",
+      "file": "assets/img/sub/sports14.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports16.jpg",
+      "file": "assets/img/sub/sports16.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports17.jpg",
+      "file": "assets/img/sub/sports17.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sports30.jpg",
+      "file": "assets/img/sub/sports30.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/skin/board/basic_com/style.css?ver=171222",
+      "file": "assets/skin/board/basic_com/style.css",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/category01_ban.jpg",
+      "file": "assets/img/sub/category01_ban.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/category01_01.png",
+      "file": "assets/img/sub/category01_01.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/category01_02.png",
+      "file": "assets/img/sub/category01_02.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/category01_03.png",
+      "file": "assets/img/sub/category01_03.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/category02_ban.jpg",
+      "file": "assets/img/sub/category02_ban.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/category02_01.png",
+      "file": "assets/img/sub/category02_01.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/category02_02.png",
+      "file": "assets/img/sub/category02_02.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/category02_03.png",
+      "file": "assets/img/sub/category02_03.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/category03_ban.jpg",
+      "file": "assets/img/sub/category03_ban.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/category03_01.png",
+      "file": "assets/img/sub/category03_01.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/category03_02.png",
+      "file": "assets/img/sub/category03_02.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/category03_03.png",
+      "file": "assets/img/sub/category03_03.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/category04_ban.jpg",
+      "file": "assets/img/sub/category04_ban.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/category04_01.png",
+      "file": "assets/img/sub/category04_01.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/skin/board/calender/style.css",
+      "file": "assets/skin/board/calender/style.css",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/skin/board/photo/style.css?ver=171222",
+      "file": "assets/skin/board/photo/style.css",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2610/thumb-9a6dbb736b6ced58568791090fa44625_1790845380_1017_308x229.jpg",
+      "file": "assets/data/editor/2610/thumb-9a6dbb736b6ced58568791090fa44625_1790845380_1017_308x229.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2609/thumb-1d3b81dd821a307158d50f51a8216bc4_1789549004_4423_308x229.jpg",
+      "file": "assets/data/editor/2609/thumb-1d3b81dd821a307158d50f51a8216bc4_1789549004_4423_308x229.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784017231_1363_308x229.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784017231_1363_308x229.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/skin/board/gallery/style.css?ver=171222",
+      "file": "assets/skin/board/gallery/style.css",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/js/viewimageresize.js",
+      "file": "assets/js/viewimageresize.js",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2611/thumb-1079a3404e91f1c4a47f6a5f95a28ce5_1793591546_9827_1150x767.jpg",
+      "file": "assets/data/editor/2611/thumb-1079a3404e91f1c4a47f6a5f95a28ce5_1793591546_9827_1150x767.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2611/thumb-1079a3404e91f1c4a47f6a5f95a28ce5_1793591543_6611_1150x767.jpg",
+      "file": "assets/data/editor/2611/thumb-1079a3404e91f1c4a47f6a5f95a28ce5_1793591543_6611_1150x767.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2606/57fdc9d7ca27724ad1cec64c093c5ab1_1780281092_0762.png",
+      "file": "assets/data/editor/2606/57fdc9d7ca27724ad1cec64c093c5ab1_1780281092_0762.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2606/57fdc9d7ca27724ad1cec64c093c5ab1_1780281092_1431.png",
+      "file": "assets/data/editor/2606/57fdc9d7ca27724ad1cec64c093c5ab1_1780281092_1431.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2610/thumb-9a6dbb736b6ced58568791090fa44625_1790845380_1017_600x450.jpg",
+      "file": "assets/data/editor/2610/thumb-9a6dbb736b6ced58568791090fa44625_1790845380_1017_600x450.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2610/thumb-9a6dbb736b6ced58568791090fa44625_1790845476_2819_600x800.jpg",
+      "file": "assets/data/editor/2610/thumb-9a6dbb736b6ced58568791090fa44625_1790845476_2819_600x800.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2610/thumb-9a6dbb736b6ced58568791090fa44625_1790845530_2117_600x800.jpg",
+      "file": "assets/data/editor/2610/thumb-9a6dbb736b6ced58568791090fa44625_1790845530_2117_600x800.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2610/thumb-9a6dbb736b6ced58568791090fa44625_1790845538_9407_600x800.jpg",
+      "file": "assets/data/editor/2610/thumb-9a6dbb736b6ced58568791090fa44625_1790845538_9407_600x800.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2610/thumb-9a6dbb736b6ced58568791090fa44625_1790845543_3341_600x450.jpg",
+      "file": "assets/data/editor/2610/thumb-9a6dbb736b6ced58568791090fa44625_1790845543_3341_600x450.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2610/thumb-9a6dbb736b6ced58568791090fa44625_1790845546_9301_600x800.jpg",
+      "file": "assets/data/editor/2610/thumb-9a6dbb736b6ced58568791090fa44625_1790845546_9301_600x800.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2609/thumb-1d3b81dd821a307158d50f51a8216bc4_1789549004_4423_600x450.jpg",
+      "file": "assets/data/editor/2609/thumb-1d3b81dd821a307158d50f51a8216bc4_1789549004_4423_600x450.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2609/thumb-1d3b81dd821a307158d50f51a8216bc4_1789548997_9153_600x450.jpg",
+      "file": "assets/data/editor/2609/thumb-1d3b81dd821a307158d50f51a8216bc4_1789548997_9153_600x450.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2609/thumb-1d3b81dd821a307158d50f51a8216bc4_1789549001_7614_600x450.jpg",
+      "file": "assets/data/editor/2609/thumb-1d3b81dd821a307158d50f51a8216bc4_1789549001_7614_600x450.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2609/thumb-1d3b81dd821a307158d50f51a8216bc4_1789549125_7295_600x749.jpg",
+      "file": "assets/data/editor/2609/thumb-1d3b81dd821a307158d50f51a8216bc4_1789549125_7295_600x749.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2609/thumb-77c0c88ba7666c806eb6ba4ebe6de1ce_1789706746_7319_600x338.jpg",
+      "file": "assets/data/editor/2609/thumb-77c0c88ba7666c806eb6ba4ebe6de1ce_1789706746_7319_600x338.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2609/thumb-1d3b81dd821a307158d50f51a8216bc4_1789549136_4167_600x450.jpg",
+      "file": "assets/data/editor/2609/thumb-1d3b81dd821a307158d50f51a8216bc4_1789549136_4167_600x450.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2609/thumb-c4ae2837f15e05e474ab63a7e83e8140_1789632871_1649_600x450.jpg",
+      "file": "assets/data/editor/2609/thumb-c4ae2837f15e05e474ab63a7e83e8140_1789632871_1649_600x450.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2609/thumb-c4ae2837f15e05e474ab63a7e83e8140_1789632883_9973_600x450.jpg",
+      "file": "assets/data/editor/2609/thumb-c4ae2837f15e05e474ab63a7e83e8140_1789632883_9973_600x450.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2609/thumb-598682dd35985b80cb413192544b84e2_1790035141_989_600x196.png",
+      "file": "assets/data/editor/2609/thumb-598682dd35985b80cb413192544b84e2_1790035141_989_600x196.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784017231_1363_600x400.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784017231_1363_600x400.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784017279_7714_600x400.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784017279_7714_600x400.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784017281_8284_600x400.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784017281_8284_600x400.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784017283_7843_600x400.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784017283_7843_600x400.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784017285_21_600x400.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784017285_21_600x400.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019188_8961_600x400.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019188_8961_600x400.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019183_426_600x400.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019183_426_600x400.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019215_4189_600x400.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019215_4189_600x400.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019219_6046_600x400.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019219_6046_600x400.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019234_4472_600x400.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019234_4472_600x400.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784017316_4583_600x400.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784017316_4583_600x400.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784017320_4818_600x338.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784017320_4818_600x338.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019265_5616_600x400.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019265_5616_600x400.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019317_5264_600x400.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019317_5264_600x400.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019323_9431_600x400.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019323_9431_600x400.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019327_6128_600x400.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019327_6128_600x400.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019336_3218_600x400.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019336_3218_600x400.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019332_1806_600x400.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019332_1806_600x400.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019340_3029_600x400.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019340_3029_600x400.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019417_2395_600x450.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019417_2395_600x450.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019421_5328_600x450.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019421_5328_600x450.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019427_9696_600x450.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019427_9696_600x450.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019431_9864_600x450.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019431_9864_600x450.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019464_126_600x450.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784019464_126_600x450.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784017421_4863_600x450.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784017421_4863_600x450.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784017422_7454_600x450.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784017422_7454_600x450.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784017424_0297_600x450.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784017424_0297_600x450.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784017425_4269_600x450.jpg",
+      "file": "assets/data/editor/2607/thumb-d6ddf1b85feb11fe760cdc902501c2ab_1784017425_4269_600x450.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/item/1784785913/thumb-20260702_2_202664WE64Ko6rWs7J6l7JWg7J247IOd7Zmc7LK07Jyh64yA7ZqM24_500x500.jpg",
+      "file": "assets/data/item/1784785913/thumb-20260702_2_202664WE64Ko6rWs7J6l7JWg7J247IOd7Zmc7LK07Jyh64yA7ZqM24_500x500.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/item/1784785913/thumb-20260702_2_202664WE64Ko6rWs7J6l7JWg7J247IOd7Zmc7LK07Jyh64yA7ZqM24_60x60.jpg",
+      "file": "assets/data/item/1784785913/thumb-20260702_2_202664WE64Ko6rWs7J6l7JWg7J247IOd7Zmc7LK07Jyh64yA7ZqM24_60x60.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/item/1775636547/thumb-26031964m07Iqk7Ys7Lig7IOd7Zmc7LK07Jyh6rWQ7Iuk_500x500.jpg",
+      "file": "assets/data/item/1775636547/thumb-26031964m07Iqk7Ys7Lig7IOd7Zmc7LK07Jyh6rWQ7Iuk_500x500.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/data/item/1775636547/thumb-26031964m07Iqk7Ys7Lig7IOd7Zmc7LK07Jyh6rWQ7Iuk_60x60.jpg",
+      "file": "assets/data/item/1775636547/thumb-26031964m07Iqk7Ys7Lig7IOd7Zmc7LK07Jyh6rWQ7Iuk_60x60.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/css/base.css",
+      "file": "assets/css/base.css",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/main/select_bg.gif",
+      "file": "assets/img/main/select_bg.gif",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/require.png",
+      "file": "assets/img/require.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/main/vis03.jpg",
+      "file": "assets/img/main/vis03.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/main/vis01.jpg",
+      "file": "assets/img/main/vis01.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/main/vis02.jpg",
+      "file": "assets/img/main/vis02.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sub_vis01.jpg",
+      "file": "assets/img/sub/sub_vis01.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sub_vis02.jpg",
+      "file": "assets/img/sub/sub_vis02.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sub_vis03.jpg",
+      "file": "assets/img/sub/sub_vis03.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sub_vis04.jpg",
+      "file": "assets/img/sub/sub_vis04.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sub_vis05.jpg",
+      "file": "assets/img/sub/sub_vis05.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/sub_vis06.jpg",
+      "file": "assets/img/sub/sub_vis06.jpg",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/ic_home.png",
+      "file": "assets/img/sub/ic_home.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/snb_arr.png",
+      "file": "assets/img/sub/snb_arr.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/ico_note.png",
+      "file": "assets/img/sub/ico_note.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/main/btnmenu.png",
+      "file": "assets/img/main/btnmenu.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/gnb_dot.png",
+      "file": "assets/img/gnb_dot.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/gnb_dot_on.png",
+      "file": "assets/img/gnb_dot_on.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/btn_close.png",
+      "file": "assets/img/btn_close.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/greeting01.png",
+      "file": "assets/img/sub/greeting01.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/greeting02.png",
+      "file": "assets/img/sub/greeting02.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/img/sub/h6_check.png",
+      "file": "assets/img/sub/h6_check.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/fonts/fontawesome-webfont.woff?v=4.2.0",
+      "file": "assets/fonts/fontawesome-webfont.woff",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/skin/shop/basic/img/btn_sb_prev.png",
+      "file": "assets/skin/shop/basic/img/btn_sb_prev.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/skin/shop/basic/img/btn_sb_next.png",
+      "file": "assets/skin/shop/basic/img/btn_sb_next.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/skin/shop/basic/img/is_button.gif",
+      "file": "assets/skin/shop/basic/img/is_button.gif",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/skin/shop/basic/img/btn_prev.png",
+      "file": "assets/skin/shop/basic/img/btn_prev.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/skin/shop/basic/img/btn_next.png",
+      "file": "assets/skin/shop/basic/img/btn_next.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/skin/shop/basic/img/sct_bg_toright.gif",
+      "file": "assets/skin/shop/basic/img/sct_bg_toright.gif",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/skin/shop/basic/img/use_reply.png",
+      "file": "assets/skin/shop/basic/img/use_reply.png",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/fonts/NotoSans-Regular.woff2",
+      "file": "assets/fonts/NotoSans-Regular.woff2",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/fonts/NotoSans-Bold.woff2",
+      "file": "assets/fonts/NotoSans-Bold.woff2",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/fonts/Pretendard-Light.woff2",
+      "file": "assets/fonts/Pretendard-Light.woff2",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/fonts/Pretendard-Regular.woff2",
+      "file": "assets/fonts/Pretendard-Regular.woff2",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/fonts/Pretendard-Medium.woff2",
+      "file": "assets/fonts/Pretendard-Medium.woff2",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/fonts/Pretendard-SemiBold.woff2",
+      "file": "assets/fonts/Pretendard-SemiBold.woff2",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/fonts/Pretendard-Bold.woff2",
+      "file": "assets/fonts/Pretendard-Bold.woff2",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/fonts/Pretendard-ExtraBold.woff2",
+      "file": "assets/fonts/Pretendard-ExtraBold.woff2",
+      "ok": true
+    },
+    {
+      "url": "http://namgupsa.or.kr/fonts/Pretendard-Black.woff2",
+      "file": "assets/fonts/Pretendard-Black.woff2",
+      "ok": true
+    },
+    {
+      "url": "https://img.youtube.com/vi/4donHb2OC_Q/maxresdefault.jpg",
+      "file": "assets/img/video-4donHb2OC_Q.jpg",
+      "ok": true
+    },
+    {
+      "url": "https://img.youtube.com/vi/Yej7r6AQ4AU/maxresdefault.jpg",
+      "file": "assets/img/video-Yej7r6AQ4AU.jpg",
+      "ok": true
+    }
+  ],
+  "calendar": {
+    "initial": "2026-01",
+    "allowed": [
+      "2025-12",
+      "2026-01",
+      "2026-02"
+    ]
+  },
+  "cleanup": {
+    "maxPostsPerBoard": 3,
+    "retainedPostIds": {
+      "notice": [
+        "153",
+        "151",
+        "143"
+      ],
+      "freeboard": [
+        "4"
+      ],
+      "recruit": [
+        "51"
+      ],
+      "photogallery": [
+        "204",
+        "203",
+        "201"
+      ],
+      "lecture": [
+        "41",
+        "38"
+      ],
+      "rules": [
+        "4",
+        "3"
+      ],
+      "document": [
+        "22"
+      ]
+    },
+    "unusedFilesRemoved": 326,
+    "unusedBytesRemoved": 336208077,
+    "emptyDirectoriesRemoved": 71
+  },
+  "commonIncludes": {
+    "header": "includes/header.html",
+    "footer": "includes/footer.html",
+    "loader": "includes/include.js",
+    "fileCache": "includes/cache.js",
+    "connectedPages": [
+      "index.html",
+      "sub/bbs-board--040ed24aee59.html",
+      "sub/bbs-board--04c072da1904.html",
+      "sub/bbs-board--10aba868eec0.html",
+      "sub/bbs-board--2e20823680c9.html",
+      "sub/bbs-board--309cd90ec3c8.html",
+      "sub/bbs-board--3277ca14545a.html",
+      "sub/bbs-board--34421572e87e.html",
+      "sub/bbs-board--390be7849a4f.html",
+      "sub/bbs-board--3ac061c170ad.html",
+      "sub/bbs-board--3b5061ff3032.html",
+      "sub/bbs-board--3dabed5f2057.html",
+      "sub/bbs-board--423f593db14c.html",
+      "sub/bbs-board--49fd8f21bceb.html",
+      "sub/bbs-board--4f7a665f1ab1.html",
+      "sub/bbs-board--4fc7021a8fdd.html",
+      "sub/bbs-board--88af2602b3ee.html",
+      "sub/bbs-board--8b058109e0ba.html",
+      "sub/bbs-board--9644d534d523.html",
+      "sub/bbs-board--983d4a9ee638.html",
+      "sub/bbs-board--b057a67ea069.html",
+      "sub/bbs-board--b2dbd6fd39ce.html",
+      "sub/bbs-board--d14445d299e7.html",
+      "sub/bbs-board--d55f4446f8c8.html",
+      "sub/bbs-board--e9a0f4ec6d0b.html",
+      "sub/bbs-board--ef3c978307bc.html",
+      "sub/bbs-board--f2e1f91fee0a.html",
+      "sub/bbs-login.html",
+      "sub/bbs-register.html",
+      "sub/shop-item--668f80a79f97.html",
+      "sub/shop-item--671a399e508c.html",
+      "sub/shop-item--860659da7d46.html",
+      "sub/shop-list--425e93acd624.html",
+      "sub/shop-list--dba4396fa9a5.html",
+      "sub/shop-list--fc83df4d88e2.html",
+      "sub/sub-category.html",
+      "sub/sub-greeting.html",
+      "sub/sub-history.html",
+      "sub/sub-location.html",
+      "sub/sub-organ.html",
+      "sub/sub-sports.html",
+      "sub/sub-sportsall.html",
+      "sub/sub-sportselite.html",
+      "sub/sub-sub08_02.html",
+      "sub/sub-sub08_03.html",
+      "sub/sub-vision.html"
+    ],
+    "externalVideoPages": [
+      "sub/bbs-link--ceb6f0892afd.html",
+      "sub/bbs-link--e16d4db15473.html"
+    ]
+  }
+}
